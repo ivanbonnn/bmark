@@ -1,0 +1,197 @@
+:root {
+    --color-shade1: #677071;
+    --color-black: #021112;
+    --color-shade2: #CCCFD0;
+}
+
+body,
+* {
+    font-family: "Noto Serif", serif;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    text-decoration: none;
+}
+
+.container {
+    border: 2px solid red;
+    max-width: 1620px;
+    margin: 0 auto;
+}
+
+header {
+    background-color: #FBEDDA;
+}
+
+.logo {
+    color: var(--color-black);
+    font-weight: bold;
+    display: inline-block;
+    margin-top: 51px;
+    margin-right: 410px;
+    margin-left: 150px;
+}
+
+.logo img {
+    width: 130px;
+}
+
+nav ul {
+    display: inline-block;
+}
+
+nav ul li:last-child {
+    margin-right: 0;
+}
+
+header ul li{
+    display: inline-block;
+    list-style-type: none;
+    margin-right: 80px;
+    font-size: 18px;
+}
+
+header h1 {
+    font-size: 80px;
+    margin-top: 225px;
+    line-height: 105px;
+    text-align: center;
+}
+
+header p {
+    text-align: center;
+    margin-top: 31px;
+    color: var(--color-shade1);
+    margin-bottom: 132px;
+}
+
+nav li a{
+    color: var(--color-black);
+}
+
+.signin-btn {
+    color: #fff;
+    display: inline-block;
+    margin-left: 107px;
+    padding: 10px 25px;
+    border-radius: 8px;
+    background-color: #13A6BA;
+}
+
+.home-search {
+    width: 1273px;
+    background-color: #fff;
+    border-radius: 20px;
+    margin: 0 auto;
+
+}
+
+.top {
+    border-bottom: 1px solid #E0E2E3;
+    border-radius: 20px 20px 0 0;
+    margin-right: auto;
+    margin-left: auto;
+}
+
+header .top input {
+    border: none;
+    border-bottom: 3px solid transparent;
+    color: var(--color-shade2);
+    font-size: 26px;
+    line-height: 36px;
+    background: transparent;
+    display: inline-block;
+    margin-right: 87px;
+    padding: 45px 0 30px 0;
+    cursor: pointer;
+}
+
+header .top input:first-child {
+    margin-left: 54px;
+    /* margin-top: 45px; */
+}
+
+header .top input:last-child {
+    margin-right: none;
+}
+
+header .top input:hover {
+    color: var(--color-black);
+    border-bottom: 3px solid var(--color-black);
+}
+
+header .bottom {
+    padding: 27px;
+    border-radius: 0  0 20px 20px;
+}
+
+header .Location,
+.Property-Type,
+.Average-Price {
+    display: inline-block;
+    border-right: 1px solid red;
+}
+
+header .bottom span {
+    color: var(--color-shade1);
+    font-size: 18px;
+}
+
+header .bottom h3 {
+    color: var(--color-black);
+    font-size: 36px;
+    line-height: 50px;
+    text-align: center;
+    /* margin-left: 40px;
+    margin-right: 50px; */
+}
+
+header .bottom .Location h3 {
+    margin-left: 33px;
+    margin-right: 50px;
+}
+
+header .bottom .Property-Type  h3 {
+    margin-left: 35px;
+    margin-right: 50px;
+}
+
+header .bottom .Average-Price h3 {
+    margin-left: 22px;
+    margin-right: 50px;
+}
+
+header .bottom .btn_search {
+    color: #fff;
+    background-color: #13A6BA;
+    border-radius: 20px;
+    display: inline-block;
+    padding: 26px 57px;
+    border: none;
+    font-size: 28px;
+    cursor: pointer;
+    margin-left: 170px;
+    vertical-align: top;
+}
+
+header .house-img {
+    width: 100%;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
